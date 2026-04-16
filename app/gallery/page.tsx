@@ -1,16 +1,15 @@
 'use client'
-import { useState, useRef, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import Navbar from '@/components/Navbar'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
-  Calendar, Clock, MapPin, ChevronDown, Users, ArrowRight, Image as ImageIcon,
-  ChevronLeft, ChevronRight, X, Star, Phone, Trophy, DollarSign,
+  Calendar, Clock, MapPin, Users, ArrowRight, Image as ImageIcon,
+  X, Star, Phone, Trophy, DollarSign,
   ArrowUpRight,
   Play
 } from 'lucide-react'
 import { eventCategories } from './eventData'
 import { upcomingEvents } from './eventData'
-import Footer from '@/components/Footer'
 import Head from 'next/head'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -39,7 +38,6 @@ export default function Events() {
 
   const [selectedEvent, setSelectedEvent] = useState<Event | null>(null);
   const [showGallery, setShowGallery] = useState(false);
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   // Initialize active year for each category
   useEffect(() => {
@@ -570,7 +568,6 @@ export default function Events() {
                           onClick={(e) => {
                             e.stopPropagation();
                             setShowGallery(true);
-                            setCurrentImageIndex(0);
                           }}
                           className="flex items-center justify-center gap-2 px-6 py-3 bg-transparent border border-purple-500 rounded-full hover:bg-purple-500/20 transition-colors duration-300 shadow-md"
                         >
@@ -687,7 +684,7 @@ export default function Events() {
                 >
                   {/* Description */}
                   <p className="text-gray-300 text-lg md:text-xl leading-relaxed mb-8 space-y-4">
-                    Dive into <span className="text-yellow-300 font-medium">Gradient's immersive game</span>, where interconnected websites hide cryptic clues and thrilling puzzles.
+                    Dive into <span className="text-yellow-300 font-medium">Gradient&apos;s immersive game</span>, where interconnected websites hide cryptic clues and thrilling puzzles.
                     <br /><br />
                     Solve challenges, uncover secrets, and piece together the ultimate mystery.
                     <br />

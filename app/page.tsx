@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { Calendar, Clock, MapPin, Users, Trophy, Phone, ExternalLink } from "lucide-react";
-import Link from "next/link";
 
 const events = [
   {

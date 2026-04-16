@@ -1,6 +1,6 @@
 "use client"
 import { motion } from 'framer-motion'
-import { Twitter, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
+import { Instagram, Linkedin, Mail, MapPin } from 'lucide-react'
 import Link from 'next/link'
 
 const Footer = () => {
